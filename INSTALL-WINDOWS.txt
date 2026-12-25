@@ -19,5 +19,10 @@ download an AI model, or send audio/screenshots to the cloud. It cannot
 understand the screen or perform arbitrary natural-language tasks.
 Voice accuracy depends on Windows speech-language support.
 
+RISK MANAGER opens an educational binary-options calculator, not a broker.
+The default $50 to $300 in 15 days requires about 12.69% compounded growth
+every day. This is a hypothetical target, not a forecast or guarantee.
+Binary options can lose the entire stake; the app does not place trades.
+
 This unsigned app may trigger Windows SmartScreen. Run only if you trust
 the source. Use STOP ALL to stop a click macro.

@@ -11,4 +11,6 @@ A small, offline desktop utility for PCs with limited memory. It uses Windows sp
 
 Commands include `open notepad`, `open calculator`, `click 400 300`, `type hello`, `press enter`, `take screenshot`, and `stop all`. Say `help` for the command list. Repeated-click macros require confirmation. **STOP ALL** stops a macro.
 
+The **RISK MANAGER** button opens an educational binary-options calculator. Its default example ($50 to $300 in 15 days) requires about **12.69% compounded growth every day**. The calculator also shows hypothetical daily balances, stake size at the selected risk percentage, the effect of five consecutive losses, and the break-even win rate for the selected payout. These are arithmetic illustrations, not forecasts, signals, or a guaranteed trading series; binary options can lose the full stake. The app does not connect to a broker or place trades.
+
 This is not a screen-understanding AI: it cannot inspect the screen to infer what to click or follow arbitrary natural-language requests. Voice accuracy depends on installed Windows speech-language support; Roman Urdu recognition may be limited. The app is unsigned, so Windows SmartScreen may warn before opening it.
