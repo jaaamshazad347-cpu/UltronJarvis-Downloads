@@ -1,0 +1,17 @@
+ULTRON JARVIS - WINDOWS 10 SETUP
+
+1. Install Ollama for Windows from https://ollama.com/download/windows
+2. Open PowerShell and run: ollama pull qwen2.5vl:3b
+   The model download is several GB. Keep Ollama running.
+3. Extract this ZIP and run UltronJarvis.exe.
+4. Keep Local AI settings at http://localhost:11434 and qwen2.5vl:3b.
+5. Click CHECK LOCAL AI. The microphone listens after app launch.
+6. Use STARTUP: ON if the app should launch when you sign into Windows.
+
+Inference is local; audio and screenshots are not sent to cloud AI. The
+primary screen is captured for each voice/typed AI request if the checkbox
+is enabled. The app does not continuously analyze the screen between requests.
+Windows speech-language support affects voice transcription accuracy.
+
+This is unsigned software and may trigger Windows SmartScreen. Run only if
+you trust the source. Use STOP ALL to cancel a current AI request.
